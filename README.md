@@ -2,6 +2,8 @@
  
 
 StudyMate is a next-generation educational platform designed to transform static study materials into a dynamic, **mistake-centric** ecosystem. By combining Retrieval-Augmented Generation (RAG) with persistent performance tracking, StudyMate identifies conceptual gaps and reinforces them through interactive tutoring, adaptive testing, and personalized audio reinforcement.
+<img width="1821" height="867" alt="image" src="https://github.com/user-attachments/assets/2392ed7d-9404-4fed-9abb-1a833dd8c6d5" />
+
 
 ---
 
